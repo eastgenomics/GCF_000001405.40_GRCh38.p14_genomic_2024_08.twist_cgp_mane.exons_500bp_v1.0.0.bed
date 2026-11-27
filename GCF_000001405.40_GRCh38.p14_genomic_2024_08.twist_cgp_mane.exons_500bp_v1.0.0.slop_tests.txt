@@ -1,0 +1,11 @@
+Checking GCF_000001405.40_GRCh38.p14_genomic_2024_08.twist_cgp_mane.exons_500bp_v1.0.0.bed against GCF_000001405.40_GRCh38.p14_genomic_2024_08.twist_cgp_mane.exons_5bp_v1.0.0.bed (flank 495 bp)
+  PASS  1. row count preserved (input 8484, output 8484)
+  PASS  2. all chromosomes present in genome file
+  PASS  3. all intervals valid (0 <= start < end <= chrom length)
+  PASS  4. every row has exactly the expected coordinates; other columns unchanged
+  PASS  5. every original interval fully contained in the output (8484 of 8484)
+        8484 rows grew by 990 bp, 0 clamped at a chromosome end
+  PASS  6. width increase is 2N, or less only at chromosome ends
+  PASS  7. output sorted in genome-file order, then by start
+  PASS  8. every row has a name in column 4 (576 distinct names)
+  -- 8 passed, 0 failed
